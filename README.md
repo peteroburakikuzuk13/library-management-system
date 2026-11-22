@@ -38,7 +38,7 @@ The library management system provides the following functionalities:
 - Category Management: Create and view book categories.
 - Overdue Tracking: Identify overdue books and calculate applicable fines.
 - Security: Password hashing, prepared SQL statements, input validation and session protection.
-  4. System Features
+  4. System Features.
 
 The Library Management System includes the following features:
  User Authentication
@@ -118,8 +118,7 @@ STATISTICS TO BE DISPLAYED.
 - Active Members: Shows members who are allowed to borrow books.
 - Suspended Members: Shows members who are temporarily not allowed to borrow books.
 - Returned Books: Shows the number of books that have been returned.
-
- Purpose of the Statistics Report
+Purpose of the Statistics Report
 
 The statistics report will help the librarian monitor book availability, track borrowing activities, identify overdue books and understand membership records.
 
